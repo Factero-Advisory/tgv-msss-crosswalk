@@ -652,7 +652,7 @@ def methodo(lang):
       for k, v in REL.items())
     if fr:
         t = "Méthodologie des correspondances TGV"
-        d = ("Comment les 1302 correspondances entre la TGV et 13 référentiels sont produites, "
+        d = ("Comment les 1333 correspondances entre la TGV et 13 référentiels sont produites, "
              "qualifiées, justifiées puis soumises à une vérification contradictoire.")
         body = f"""<div class="hero"><div class="wrap"><h1>Méthodologie</h1>
 <p class="lede">{E(d)}</p></div></div><main><div class="wrap">
@@ -692,7 +692,7 @@ que le pourcentage.</p>
 </div></main>"""
     else:
         t = "TGV crosswalk methodology"
-        d = ("How the 1302 mappings between Quebec's TGV and 13 frameworks are produced, "
+        d = ("How the 1333 mappings between Quebec's TGV and 13 frameworks are produced, "
              "qualified, justified and adversarially reviewed.")
         body = f"""<div class="hero"><div class="wrap"><h1>Methodology</h1>
 <p class="lede">{E(d)}</p></div></div><main><div class="wrap">

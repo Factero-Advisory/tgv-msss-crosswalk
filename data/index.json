@@ -11,10 +11,10 @@
   "criteres_tgv_total": 382,
   "criteres_tgv_couverts": 286,
   "referentiels": 13,
-  "correspondances_total": 1302,
+  "correspondances_total": 1333,
   "relations": {
    "tgv_plus_etroit": 642,
-   "recoupement_partiel": 551,
+   "recoupement_partiel": 582,
    "equivalent": 72,
    "tgv_plus_large": 37
   }
@@ -106,13 +106,13 @@
    "slug": "rgpd-gdpr",
    "nom": "RGPD / GDPR (UE 2016/679)",
    "categorie": "Réglementation",
-   "correspondances": 110,
-   "criteres_tgv": 98,
-   "controles_cible_touches": 51,
+   "correspondances": 141,
+   "criteres_tgv": 102,
+   "controles_cible_touches": 69,
    "controles_total": 287,
    "relations": {
     "tgv_plus_etroit": 16,
-    "recoupement_partiel": 90,
+    "recoupement_partiel": 121,
     "equivalent": 2,
     "tgv_plus_large": 2
    }

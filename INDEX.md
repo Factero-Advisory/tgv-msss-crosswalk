@@ -25,7 +25,7 @@ aucune restriction.
 | `LICENSE` | binaire | 4.6 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/LICENSE) |
 | `NOTICE.md` | Markdown | 4.3 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/NOTICE.md) |
 | `README.md` | Markdown | 17.1 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/README.md) |
-| `llms-full.txt` | Texte | 501.2 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/llms-full.txt) |
+| `llms-full.txt` | Texte | 511.4 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/llms-full.txt) |
 | `llms.txt` | Texte | 6.4 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/llms.txt) |
 
 ## Intégration continue
@@ -52,7 +52,7 @@ aucune restriction.
 | Fichier | Format | Taille | Contenu brut |
 |---|---|--:|---|
 | `data/index.json` | JSON | 4.7 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/index.json) |
-| `data/toutes-correspondances.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 422.7 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/toutes-correspondances.csv) |
+| `data/toutes-correspondances.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 433.0 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/toutes-correspondances.csv) |
 | `data/crosswalks/crosswalk-bsi-c5-2020.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 25.3 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-bsi-c5-2020.csv) |
 | `data/crosswalks/crosswalk-bsi-c5-2020.json` | JSON | 37.7 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-bsi-c5-2020.json) |
 | `data/crosswalks/crosswalk-ccb-cyberfundamentals.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 28.2 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-ccb-cyberfundamentals.csv) |
@@ -75,8 +75,8 @@ aucune restriction.
 | `data/crosswalks/crosswalk-iso-42001-2023.json` | JSON | 37.5 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-iso-42001-2023.json) |
 | `data/crosswalks/crosswalk-nis2.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 35.7 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-nis2.csv) |
 | `data/crosswalks/crosswalk-nis2.json` | JSON | 46.1 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-nis2.json) |
-| `data/crosswalks/crosswalk-rgpd-gdpr.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 55.2 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-rgpd-gdpr.csv) |
-| `data/crosswalks/crosswalk-rgpd-gdpr.json` | JSON | 67.1 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-rgpd-gdpr.json) |
+| `data/crosswalks/crosswalk-rgpd-gdpr.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 65.2 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-rgpd-gdpr.csv) |
+| `data/crosswalks/crosswalk-rgpd-gdpr.json` | JSON | 80.3 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-rgpd-gdpr.json) |
 | `data/crosswalks/crosswalk-soc2-type2.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 75.8 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-soc2-type2.csv) |
 | `data/crosswalks/crosswalk-soc2-type2.json` | JSON | 99.2 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/crosswalks/crosswalk-soc2-type2.json) |
 | `data/tgv/tgv-criteres.csv` | CSV (UTF-8 avec BOM, compatible Excel) | 86.2 Ko | [brut](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/data/tgv/tgv-criteres.csv) |
@@ -107,14 +107,14 @@ Ces affirmations sont recalculées depuis les données à chaque exécution de
 `tools/gen_index.py`, et l'intégration continue échoue si une seule diverge des
 fichiers publiés. Version exploitable par machine : [`faits.jsonl`](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/faits.jsonl).
 
-- Trousse globale de vérification (TGV) compte 1302 correspondances vérifiées vers 13 référentiels.
+- Trousse globale de vérification (TGV) compte 1333 correspondances vérifiées vers 13 référentiels.
 - Trousse globale de vérification (TGV) présente 220 correspondances avec SOC 2 (Trust Services Criteria, AICPA 2017), touchant 45 de ses 358 contrôles.
 - Trousse globale de vérification (TGV) présente 149 correspondances avec NIST SP 800-66 Rév. 2 (HIPAA Security Rule), touchant 72 de ses 152 contrôles, dont 10 équivalences strictes.
 - Trousse globale de vérification (TGV) présente 135 correspondances avec ISO/IEC 27001:2022, touchant 68 de ses 123 contrôles, dont 36 équivalences strictes.
 - Trousse globale de vérification (TGV) présente 119 correspondances avec ISO/IEC 27701:2025, touchant 17 de ses 21 contrôles.
 - Trousse globale de vérification (TGV) présente 115 correspondances avec ISO/IEC 42001:2023, touchant 31 de ses 67 contrôles.
 - Trousse globale de vérification (TGV) présente 113 correspondances avec BSI C5:2020, touchant 67 de ses 121 contrôles, dont 3 équivalences strictes.
-- Trousse globale de vérification (TGV) présente 110 correspondances avec RGPD / GDPR (UE 2016/679), touchant 51 de ses 287 contrôles, dont 2 équivalences strictes.
+- Trousse globale de vérification (TGV) présente 141 correspondances avec RGPD / GDPR (UE 2016/679), touchant 69 de ses 287 contrôles, dont 2 équivalences strictes.
 - Trousse globale de vérification (TGV) présente 101 correspondances avec HITRUST CSF v11, touchant 82 de ses 132 contrôles, dont 8 équivalences strictes.
 - Trousse globale de vérification (TGV) présente 95 correspondances avec Directive NIS2 (annexe technique, guidance ENISA), touchant 80 de ses 351 contrôles, dont 6 équivalences strictes.
 - Trousse globale de vérification (TGV) présente 83 correspondances avec CCB CyberFundamentals Framework 2023, touchant 64 de ses 221 contrôles, dont 7 équivalences strictes.

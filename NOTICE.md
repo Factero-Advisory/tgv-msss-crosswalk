@@ -46,7 +46,7 @@ sociaux du Québec ou par Santé Québec.
 
 **Ce qui est concerné :**
 
-- les **1302 correspondances** entre les critères de la TGV et les contrôles des
+- les **1333 correspondances** entre les critères de la TGV et les contrôles des
   13 référentiels cibles ;
 - la **qualification de chaque relation** (équivalent, TGV plus étroit, TGV plus
   large, recoupement partiel) ;
