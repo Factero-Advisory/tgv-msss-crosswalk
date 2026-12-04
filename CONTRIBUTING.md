@@ -10,7 +10,7 @@ référence du critère TGV, celle du contrôle cible, et votre argument. Citez 
 des deux exigences quand c'est possible : c'est ce qui permet de trancher vite.
 
 Les correspondances de ce dépôt ont été produites puis filtrées par une relecture
-contradictoire, mais aucun filtre n'est parfait sur 1302 liens. Si vous préparez une
+contradictoire, mais aucun filtre n'est parfait sur 1333 liens. Si vous préparez une
 certification et qu'un auditeur a rejeté une équivalence publiée ici, c'est
 précisément le retour qui a le plus de valeur.
 

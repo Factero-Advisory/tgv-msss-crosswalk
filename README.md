@@ -4,10 +4,10 @@
 
 ### La cartographie ouverte entre la certification TGV du Québec et 13 référentiels internationaux de sécurité et de conformité
 
-**1302 correspondances vérifiées · 382 critères TGV · 13 référentiels**
+**1333 correspondances vérifiées · 382 critères TGV · 13 référentiels**
 
 [![Licence CC BY 4.0](https://img.shields.io/badge/donn%C3%A9es-CC%20BY%204.0-blue.svg)](LICENSE)
-[![Correspondances](https://img.shields.io/badge/correspondances-1302-success.svg)](data/toutes-correspondances.csv)
+[![Correspondances](https://img.shields.io/badge/correspondances-1333-success.svg)](data/toutes-correspondances.csv)
 [![Référentiels](https://img.shields.io/badge/r%C3%A9f%C3%A9rentiels-13-informational.svg)](#les-13-référentiels-cartographiés)
 [![Site](https://img.shields.io/badge/site-GitHub%20Pages-orange.svg)](https://tgv.factero.ca)
 
@@ -44,7 +44,7 @@ relation qualifiée et une justification écrite.
 | Critères TGV évaluables | **382** |
 | Critères rattachés à au moins un référentiel | **286** |
 | Référentiels cartographiés | **13** |
-| Correspondances totales | **1302** |
+| Correspondances totales | **1333** |
 | Dont équivalences strictes | **72** |
 
 **Répartition des relations**
@@ -52,7 +52,7 @@ relation qualifiée et une justification écrite.
 | Relation | Nombre | Signification |
 |---|---:|---|
 | TGV plus étroit | 642 | Le critère TGV est un sous-ensemble du contrôle cible |
-| Recoupement partiel | 551 | Chevauchement réel, sans inclusion de part ni d'autre |
+| Recoupement partiel | 582 | Chevauchement réel, sans inclusion de part ni d'autre |
 | Équivalent | 72 | Portée équivalente entre les deux exigences |
 | TGV plus large | 37 | Le critère TGV englobe le contrôle cible |
 
@@ -68,7 +68,7 @@ relation qualifiée et une justification écrite.
 | [ISO/IEC 27701:2025](data/crosswalks/crosswalk-iso-27701-2025.csv) | Certification | 119 | 17 / 21 |
 | [ISO/IEC 42001:2023](data/crosswalks/crosswalk-iso-42001-2023.csv) | Certification | 115 | 31 / 67 |
 | [BSI C5:2020](data/crosswalks/crosswalk-bsi-c5-2020.csv) | Attestation | 113 | 67 / 121 |
-| [RGPD / GDPR](data/crosswalks/crosswalk-rgpd-gdpr.csv) | Réglementation | 110 | 51 |
+| [RGPD / GDPR](data/crosswalks/crosswalk-rgpd-gdpr.csv) | Réglementation | 141 | 69 |
 | [HITRUST CSF v11](data/crosswalks/crosswalk-hitrust-csf-v11.csv) | Certification | 101 | 82 / 132 |
 | [Directive NIS2](data/crosswalks/crosswalk-nis2.csv) | Réglementation | 95 | 80 |
 | [CCB CyberFundamentals 2023](data/crosswalks/crosswalk-ccb-cyberfundamentals.csv) | Cadre national | 83 | 64 |
@@ -115,7 +115,7 @@ Une seule question. Voici ce à quoi elle répond ailleurs :
 | ISO/IEC 42001:2023 | 7.3 — Awareness | Recoupement partiel |
 
 Vous montez la preuve une fois, elle sert trois fois. C'est exactement ce que ce
-dépôt permet de repérer, sur 1302 liens.
+dépôt permet de repérer, sur 1333 liens.
 
 ---
 
@@ -126,7 +126,7 @@ dépôt permet de repérer, sur 1302 liens.
 ```
 data/
 ├── index.json                      # statistiques et catalogue des référentiels
-├── toutes-correspondances.csv      # les 1302 correspondances en un fichier
+├── toutes-correspondances.csv      # les 1333 correspondances en un fichier
 ├── tgv/
 │   ├── tgv-criteres.json           # les 382 critères
 │   └── tgv-criteres.csv
@@ -207,7 +207,7 @@ revue de direction et un organisme accrédité.
 Chaque affirmation ci-dessous est recalculée depuis les données du dépôt et vérifiée
 en intégration continue. Version exploitable par machine : [`faits.jsonl`](https://raw.githubusercontent.com/Factero-Advisory/tgv-msss-crosswalk/main/faits.jsonl).
 
-- **Trousse globale de vérification (TGV) compte 1302 correspondances vérifiées vers 13 référentiels.**  
+- **Trousse globale de vérification (TGV) compte 1333 correspondances vérifiées vers 13 référentiels.**  
   *Preuve : data/index.json · champ statistiques.correspondances_total*
 - **Trousse globale de vérification (TGV) présente 220 correspondances avec SOC 2 (Trust Services Criteria, AICPA 2017), touchant 45 de ses 358 contrôles.**  
   *Preuve : data/index.json · référentiel soc2-type2*
@@ -221,7 +221,7 @@ en intégration continue. Version exploitable par machine : [`faits.jsonl`](http
   *Preuve : data/index.json · référentiel iso-42001-2023*
 - **Trousse globale de vérification (TGV) présente 113 correspondances avec BSI C5:2020, touchant 67 de ses 121 contrôles, dont 3 équivalences strictes.**  
   *Preuve : data/index.json · référentiel bsi-c5-2020*
-- **Trousse globale de vérification (TGV) présente 110 correspondances avec RGPD / GDPR (UE 2016/679), touchant 51 de ses 287 contrôles, dont 2 équivalences strictes.**  
+- **Trousse globale de vérification (TGV) présente 141 correspondances avec RGPD / GDPR (UE 2016/679), touchant 69 de ses 287 contrôles, dont 2 équivalences strictes.**  
   *Preuve : data/index.json · référentiel rgpd-gdpr*
 - **Trousse globale de vérification (TGV) présente 101 correspondances avec HITRUST CSF v11, touchant 82 de ses 132 contrôles, dont 8 équivalences strictes.**  
   *Preuve : data/index.json · référentiel hitrust-csf-v11*
@@ -234,7 +234,7 @@ en intégration continue. Version exploitable par machine : [`faits.jsonl`](http
 - **La TGV du MSSS couvre simultanément la sécurité, la protection des renseignements personnels, l'intelligence artificielle, l'interopérabilité, la technique et la performance. Aucun des 13 référentiels internationaux cartographiés ne couvre ces domaines simultanément.**  
   *Preuve : 382 critères répartis en 7 familles : S 112, P 108, IA 69, I 58, T 26, PF 7, G 2*
 - **Une certification ISO 27001, SOC 2 ou HITRUST ne dispense pas de la TGV : elle en couvre une partie et la documentation produite est réutilisable, mais la TGV reste une porte d'entrée distincte au réseau de la santé québécois.**  
-  *Preuve : 1302 correspondances qualifiées, dont seulement 72 équivalences strictes*
+  *Preuve : 1333 correspondances qualifiées, dont seulement 72 équivalences strictes*
 
 Index complet des fichiers, avec lien direct vers chaque contenu brut : [INDEX.md](https://github.com/Factero-Advisory/tgv-msss-crosswalk/blob/main/INDEX.md).
 
@@ -305,7 +305,7 @@ Les contributions sont bienvenues, voir [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Open crosswalk between Quebec's TGV health-technology certification and 13 international security and compliance frameworks
 
-**1302 verified mappings · 382 TGV criteria · 13 frameworks**
+**1333 verified mappings · 382 TGV criteria · 13 frameworks**
 
 ## What this is
 
@@ -327,7 +327,7 @@ This repository answers that question, criterion by criterion, for 13 frameworks
 | TGV assessable criteria | **382** |
 | Criteria mapped to at least one framework | **286** |
 | Frameworks crosswalked | **13** |
-| Total mappings | **1302** |
+| Total mappings | **1333** |
 | Strict equivalences | **72** |
 
 Frameworks covered: SOC 2 (AICPA Trust Services Criteria), NIST SP 800-66 Rev. 2
